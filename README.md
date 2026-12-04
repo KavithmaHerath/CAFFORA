@@ -1,6 +1,8 @@
 # ☕ CAFFORA – Coffee Shop Management System
 
-\<p align="center">   \<img src="Caffora.png" alt="CAFFORA" width="100%"> \</p>
+<p align="center">
+  <img src="./Caffora.png" alt="CAFFORA" width="100%">
+</p>
 
 ## 📌 Overview
 
