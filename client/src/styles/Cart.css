@@ -1,0 +1,152 @@
+
+/* ========================================
+   CAFFORA - CART PAGE STYLES
+   Original Cart styles separated from index.css
+======================================== */
+
+/* Empty cart and order confirmation section */
+.empty-cart {
+  padding: 65px 20px;
+  text-align: center;
+  background: var(--cream);
+}
+
+.empty-cart h2 {
+  font-size: 29px;
+}
+
+.empty-cart p {
+  margin-bottom: 25px;
+  color: var(--muted);
+}
+
+/* Main cart layout */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 0.8fr;
+  align-items: start;
+  gap: 35px;
+}
+
+/* Cart items container */
+.cart-items {
+  border-top: 1px solid var(--border);
+}
+
+/* Individual cart item */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Cart product image */
+.cart-item > img {
+  width: 105px;
+  height: 100px;
+  border-radius: 3px;
+}
+
+/* Cart product information */
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  margin-bottom: 7px;
+  color: var(--brown);
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+}
+
+.cart-item-info p {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Quantity control */
+.quantity-control {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+}
+
+.quantity-control button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--brown);
+}
+
+.quantity-control span {
+  font-size: 13px;
+}
+
+/* Cart item price and remove button */
+.cart-item-end {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 20px;
+}
+
+.cart-item-end strong {
+  font-size: 14px;
+}
+
+/* Remove item button */
+.remove-button {
+  border: 0;
+  background: transparent;
+  color: #9b5d4e;
+}
+
+/* Order summary panel */
+.order-summary {
+  padding: 25px;
+  border: 1px solid var(--border);
+  background: var(--cream);
+}
+
+.order-summary h2 {
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+/* Summary rows */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 16px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Total amount */
+.summary-total {
+  padding-top: 18px;
+  border-top: 1px solid #ddd0c2;
+  color: var(--brown);
+  font-size: 16px;
+}
+
+/* Payment and checkout information */
+.summary-note {
+  margin: 20px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Place order button */
+.checkout-button {
+  width: 100%;
+}

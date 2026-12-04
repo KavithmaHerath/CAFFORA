@@ -1,0 +1,47 @@
+
+/* ========================================
+   CAFFORA - CUSTOMER DASHBOARD
+   Customer-specific dashboard styles
+======================================== */
+
+/* Main customer dashboard spacing */
+.customer-dashboard {
+  padding-top: 55px;
+}
+
+/* Welcome section layout */
+.dashboard-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+/* Welcome heading */
+.dashboard-welcome h1 {
+  margin: 12px 0;
+  font-size: 38px;
+}
+
+/* Welcome description */
+.dashboard-welcome p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Tablet layout */
+@media (max-width: 800px) {
+  .dashboard-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 520px) {
+  .dashboard-welcome h1 {
+    font-size: 31px;
+  }
+}

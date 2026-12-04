@@ -1,0 +1,439 @@
+
+/* =========================================
+   CAFFORA - ABOUT PAGE
+
+   Design direction:
+   - Warm cream backgrounds
+   - Natural coffee-brown colours
+   - Editorial typography
+   - Simple layouts with generous spacing
+========================================= */
+
+.about-page {
+  min-height: 100vh;
+  color: #38271f;
+  background: #fbf8f3;
+}
+
+/* =========================================
+   PAGE INTRODUCTION
+========================================= */
+
+.about-intro {
+  padding: 85px 0 78px;
+  background: #f3ece3;
+  border-bottom: 1px solid #e9dfd4;
+}
+
+.about-intro-content {
+  max-width: 850px;
+}
+
+.about-eyebrow,
+.about-section-label {
+  display: inline-block;
+  color: #98704f;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.about-intro h1 {
+  margin: 17px 0 21px;
+  color: #38271f;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.7rem, 5.5vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -1.2px;
+}
+
+.about-intro-content > p {
+  max-width: 620px;
+  margin: 0;
+  color: #77685d;
+  font-size: 0.97rem;
+  line-height: 1.9;
+}
+
+/* =========================================
+   STORY SECTION
+========================================= */
+
+.about-story {
+  padding: 100px 0;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* Story image */
+
+.about-story-image {
+  position: relative;
+  height: 470px;
+  overflow: hidden;
+  background: #eee5da;
+}
+
+.about-story-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.about-story-image:hover img {
+  transform: scale(1.025);
+}
+
+/* Story text */
+
+.about-story-content {
+  max-width: 510px;
+}
+
+.about-story-content h2 {
+  margin: 15px 0 24px;
+  color: #38271f;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.1rem, 3.5vw, 3rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.about-story-content > p {
+  margin: 0 0 17px;
+  color: #786b60;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+/* Text link */
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding-bottom: 5px;
+  color: #79563d;
+  border-bottom: 1px solid #b99a7e;
+  font-size: 0.87rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    gap 0.2s ease,
+    color 0.2s ease;
+}
+
+.about-text-link:hover {
+  gap: 15px;
+  color: #38271f;
+}
+
+/* =========================================
+   VALUES SECTION
+========================================= */
+
+.about-values {
+  padding: 85px 0 95px;
+  background: #f3ece3;
+  border-top: 1px solid #e9dfd4;
+  border-bottom: 1px solid #e9dfd4;
+}
+
+/* Values heading */
+
+.about-section-heading {
+  max-width: 650px;
+  margin-bottom: 42px;
+}
+
+.about-section-heading h2 {
+  margin: 14px 0 12px;
+  color: #38271f;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.about-section-heading > p {
+  margin: 0;
+  color: #827469;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* Values cards */
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-value-card {
+  min-width: 0;
+  padding: 28px 25px 30px;
+  background: #fbf8f3;
+  border: 1px solid #e9dfd4;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(65, 43, 29, 0.06);
+}
+
+/* Number and icon */
+
+.about-value-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.about-value-number {
+  color: #b49a83;
+  font-size: 0.77rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.about-value-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #79563d;
+  background: #f0e5d8;
+  border-radius: 50%;
+}
+
+/* Card text */
+
+.about-value-card h3 {
+  margin: 0 0 12px;
+  color: #493126;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.about-value-card p {
+  margin: 0;
+  color: #827468;
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.about-closing {
+  padding: 65px 0;
+  background: #fbf8f3;
+}
+
+.about-closing-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+}
+
+.about-closing-text {
+  max-width: 610px;
+}
+
+.about-closing-text h2 {
+  margin: 12px 0 10px;
+  color: #38271f;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.about-closing-text p {
+  margin: 0;
+  color: #827468;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* Closing menu link */
+
+.about-closing-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  flex-shrink: 0;
+  padding: 14px 22px;
+  color: #fffaf4;
+  background: #493126;
+  border: 1px solid #493126;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.about-closing-link:hover {
+  background: #79563d;
+  border-color: #79563d;
+}
+
+/* Keyboard accessibility */
+
+.about-text-link:focus-visible,
+.about-closing-link:focus-visible {
+  outline: 3px solid #c69a72;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .about-intro {
+    padding: 70px 0 65px;
+  }
+
+  .about-story {
+    padding: 75px 0;
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+  }
+
+  .about-story-image {
+    height: 420px;
+  }
+
+  .about-values {
+    padding: 70px 0 75px;
+  }
+
+  .about-values-grid {
+    gap: 15px;
+  }
+
+  .about-value-card {
+    padding: 24px 19px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .about-intro {
+    padding: 55px 0 48px;
+  }
+
+  .about-intro h1 {
+    font-size: 2.55rem;
+    letter-spacing: -0.6px;
+  }
+
+  .about-intro-content > p {
+    font-size: 0.88rem;
+  }
+
+  .about-story {
+    padding: 55px 0 65px;
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-story-image {
+    height: 300px;
+  }
+
+  .about-story-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .about-story-content > p {
+    font-size: 0.86rem;
+  }
+
+  .about-values {
+    padding: 55px 0 60px;
+  }
+
+  .about-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 2.1rem;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about-value-card {
+    padding: 23px 21px;
+  }
+
+  .about-value-top {
+    margin-bottom: 22px;
+  }
+
+  .about-value-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .about-closing {
+    padding: 48px 0;
+  }
+
+  .about-closing-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .about-closing-text h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-story-image img,
+  .about-value-card,
+  .about-text-link,
+  .about-closing-link {
+    transition: none;
+  }
+}

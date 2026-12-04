@@ -1,0 +1,348 @@
+
+/* ========================================
+   CAFFORA - ADMIN PRODUCTS PAGE
+======================================== */
+
+/* Toolbar */
+.admin-products-toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.admin-product-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 200px;
+  padding: 0 14px;
+  height: 45px;
+  background: #fffaf3;
+  border: 1px solid #eadcc9;
+  border-radius: 9px;
+  color: #76513b;
+}
+
+.admin-product-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #3d2b20;
+}
+
+.admin-products-toolbar select {
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #eadcc9;
+  border-radius: 9px;
+  background: #fffaf3;
+  color: #3d2b20;
+}
+
+/* Products table */
+.admin-products-table-wrapper {
+  overflow-x: auto;
+  background: #fffaf3;
+  border: 1px solid #eadcc9;
+  border-radius: 12px;
+}
+
+.admin-products-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.admin-products-table th,
+.admin-products-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee3d6;
+}
+
+.admin-products-table th {
+  background: #f5ecdf;
+  color: #76513b;
+  font-size: 13px;
+}
+
+.admin-products-table td {
+  color: #514034;
+  font-size: 14px;
+}
+
+/* Product information */
+.admin-product-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 210px;
+}
+
+.admin-product-info img,
+.admin-product-no-image {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.admin-product-no-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #efe2d1;
+  color: #76513b;
+}
+
+.admin-product-info strong,
+.admin-product-info span {
+  display: block;
+}
+
+.admin-product-info strong {
+  color: #3d2b20;
+  margin-bottom: 4px;
+}
+
+.admin-product-info span {
+  color: #8b7b6d;
+  font-size: 12px;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Product availability */
+.admin-product-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-product-status.available {
+  background: #e5f1e7;
+  color: #386d43;
+}
+
+.admin-product-status.unavailable {
+  background: #f5e7df;
+  color: #985b3e;
+}
+
+/* Product actions */
+.admin-product-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-action-edit,
+.product-action-toggle {
+  border: 1px solid #e5d4c0;
+  background: #fffaf3;
+  color: #76513b;
+  border-radius: 7px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.product-action-toggle {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-product-actions button:hover {
+  background: #efe2d1;
+}
+
+.admin-products-empty {
+  padding: 45px 20px;
+  text-align: center;
+  color: #806f61;
+}
+
+/* Messages */
+.admin-product-message {
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.admin-product-message.error {
+  background: #f8e8e4;
+  color: #a33d32;
+}
+
+.admin-product-message.success {
+  background: #e7f1e7;
+  color: #386d43;
+}
+
+/* Product modal */
+.admin-product-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(35, 25, 18, 0.62);
+  overflow-y: auto;
+}
+
+.admin-product-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #fffaf3;
+  border-radius: 15px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+.admin-product-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.admin-product-modal-header h2 {
+  margin: 7px 0 0;
+  color: #3d2b20;
+  font-family: "Playfair Display", serif;
+}
+
+.admin-product-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 8px;
+  background: #efe2d1;
+  color: #76513b;
+  cursor: pointer;
+}
+
+/* Product form */
+.admin-product-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.admin-product-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-product-field.full {
+  grid-column: 1 / -1;
+}
+
+.admin-product-field > label:not(.admin-product-checkbox):not(.admin-product-upload) {
+  color: #514034;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-product-field input:not([type="checkbox"]),
+.admin-product-field select,
+.admin-product-field textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5d4c0;
+  border-radius: 8px;
+  background: #fff;
+  color: #3d2b20;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.admin-product-field textarea {
+  resize: vertical;
+}
+
+/* Product image upload */
+.admin-product-upload {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px dashed #d8c2aa;
+  border-radius: 10px;
+  background: #f8f0e6;
+  color: #76513b;
+  cursor: pointer;
+  overflow: hidden;
+  text-align: center;
+}
+
+.admin-product-upload img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.admin-product-upload small {
+  color: #8b7b6d;
+}
+
+/* Availability checkbox */
+.admin-product-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #514034;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Form buttons */
+.admin-product-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .admin-product-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-product-field.full {
+    grid-column: auto;
+  }
+
+  .admin-product-modal {
+    padding: 18px;
+  }
+
+  .admin-products-toolbar {
+    align-items: stretch;
+  }
+
+  .admin-product-search {
+    flex-basis: 100%;
+  }
+}

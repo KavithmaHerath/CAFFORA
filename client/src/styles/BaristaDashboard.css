@@ -1,0 +1,271 @@
+
+/* ========================================
+   CAFFORA - BARISTA DASHBOARD
+======================================== */
+
+/* Main dashboard spacing */
+.barista-dashboard {
+  padding: 55px 0 80px;
+}
+
+/* Dashboard heading */
+.barista-dashboard .dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.barista-dashboard .dashboard-heading h1 {
+  margin: 10px 0;
+  color: var(--brown);
+  font-family: "Playfair Display", serif;
+}
+
+.barista-dashboard .dashboard-heading p {
+  color: var(--muted);
+}
+
+/* Summary cards */
+.barista-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.barista-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--border);
+  color: var(--brown);
+}
+
+.barista-summary-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.barista-summary-card strong {
+  font-size: 25px;
+}
+
+.barista-summary-card span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Orders grid and cards */
+.barista-orders-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.barista-order-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.barista-order-header,
+.barista-order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.order-label {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.barista-order-header h3 {
+  margin-top: 5px;
+  color: var(--brown);
+}
+
+.order-status {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #f4ead8;
+  color: #805a24;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.status-preparing {
+  background: #e9efff;
+  color: #3d5c9b;
+}
+
+/* Order information */
+.barista-order-info {
+  margin: 22px 0;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.barista-order-info p {
+  margin: 7px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.barista-order-info strong {
+  color: var(--brown);
+}
+
+/* Order items */
+.barista-order-items h4 {
+  margin-bottom: 12px;
+  color: var(--brown);
+}
+
+.barista-order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.barista-order-item strong {
+  color: var(--brown);
+}
+
+/* Special order notes */
+.barista-order-notes {
+  margin-top: 15px;
+  padding: 13px;
+  background: #fff8ec;
+  font-size: 12px;
+}
+
+.barista-order-notes p {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+/* Order footer */
+.barista-order-footer {
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
+}
+
+.barista-order-footer > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.barista-order-footer > div span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.barista-order-footer > div strong {
+  color: var(--brown);
+  font-size: 18px;
+}
+
+/* Action buttons */
+.barista-action-button,
+.refresh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 17px;
+  border: none;
+  background: var(--brown);
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.barista-action-button:disabled,
+.refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Ready status */
+.ready-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #398052;
+  font-size: 13px;
+}
+
+/* Empty and error messages */
+.barista-empty {
+  padding: 65px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.barista-empty h2 {
+  margin: 15px 0 8px;
+  color: var(--brown);
+}
+
+.barista-empty p {
+  font-size: 13px;
+}
+
+.barista-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 14px;
+  background: #fff0ef;
+  color: #a33c35;
+  font-size: 13px;
+}
+
+/* Tablet layout */
+@media (max-width: 750px) {
+  .barista-orders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .barista-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .barista-dashboard .dashboard-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 450px) {
+  .barista-order-card {
+    padding: 17px;
+  }
+
+  .barista-order-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .barista-action-button {
+    width: 100%;
+  }
+}

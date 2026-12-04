@@ -1,0 +1,90 @@
+
+/* ========================================
+   CAFFORA - NAVBAR STYLES
+   Styles for the main navigation bar
+======================================== */
+
+/* Main navigation header */
+.site-header {
+  background: #fffdf9;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Navbar layout */
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+/* Individual navigation links */
+.nav-link {
+  color: #665b53;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+/* Active and hover navigation links */
+.nav-link:hover,
+.nav-link.active {
+  color: var(--caramel);
+}
+
+/* Shopping cart link */
+.cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  color: var(--brown);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Shopping cart item count */
+.cart-count {
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--caramel);
+  color: white;
+  font-size: 11px;
+}
+
+/* Navbar action buttons and links */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Login and logout links/buttons */
+.nav-auth-link,
+.nav-auth-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  font-weight: 600;
+}
+
+/* Logout button */
+.nav-auth-button {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}

@@ -1,0 +1,262 @@
+
+/* ========================================
+   CAFFORA - ADMIN DASHBOARD
+======================================== */
+
+/* Main dashboard spacing */
+.admin-dashboard {
+  padding-top: 55px;
+}
+
+/* Dashboard statistics */
+.admin-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Dashboard sections */
+.admin-dashboard-section {
+  margin-bottom: 55px;
+}
+
+.admin-dashboard-section .dashboard-section-heading {
+  margin-bottom: 25px;
+}
+
+/* ========================================
+   LOW STOCK INGREDIENTS
+======================================== */
+
+.low-stock-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.low-stock-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+.low-stock-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff2d9;
+  color: #946319;
+}
+
+.low-stock-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.low-stock-details strong {
+  color: var(--brown);
+  font-size: 14px;
+}
+
+.low-stock-details span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.low-stock-quantity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.low-stock-quantity strong {
+  color: #a94442;
+  font-size: 17px;
+}
+
+.low-stock-quantity span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ========================================
+   RECENT ORDERS TABLE
+======================================== */
+
+.orders-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.orders-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 16px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.orders-table th {
+  color: var(--brown);
+  background: #faf6ef;
+  font-weight: 600;
+}
+
+.orders-table td {
+  color: var(--muted);
+}
+
+.orders-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ========================================
+   RECENT ORDERS PAGINATION
+======================================== */
+
+.orders-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px 0;
+}
+
+/* Pagination information */
+.pagination-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 150px;
+  text-align: center;
+}
+
+.pagination-info span {
+  color: var(--brown);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pagination-info small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Previous and Next buttons */
+.orders-pagination .button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 40px;
+  min-width: 100px;
+  padding: 0 18px;
+
+  background-color: #8b5e3c;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Button hover */
+.orders-pagination .button:hover:not(:disabled) {
+  background-color: #684329;
+  transform: translateY(-2px);
+}
+
+/* Button active */
+.orders-pagination .button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Disabled buttons */
+.orders-pagination .button:disabled {
+  background-color: #c9b9ac;
+  color: white;
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ========================================
+   RESPONSIVE ADMIN DASHBOARD
+======================================== */
+
+@media (max-width: 1000px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .low-stock-item {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .low-stock-details strong {
+    font-size: 12px;
+  }
+
+  .low-stock-quantity strong {
+    font-size: 14px;
+  }
+
+  /* Mobile pagination */
+  .orders-pagination {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .orders-pagination .button {
+    min-width: 75px;
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .pagination-info {
+    min-width: 100px;
+  }
+
+  .pagination-info span {
+    font-size: 12px;
+  }
+
+  .pagination-info small {
+    font-size: 10px;
+  }
+}

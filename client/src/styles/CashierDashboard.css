@@ -1,0 +1,189 @@
+
+/* ========================================
+   BREWHUB - CASHIER DASHBOARD
+======================================== */
+
+/* Main dashboard spacing */
+.cashier-dashboard {
+  padding: 55px 0 80px;
+}
+
+/* Dashboard heading */
+.cashier-dashboard .dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.cashier-dashboard .dashboard-heading h1 {
+  margin: 10px 0;
+  color: var(--brown);
+  font-family: "Playfair Display", serif;
+}
+
+.cashier-dashboard .dashboard-heading p {
+  color: var(--muted);
+}
+
+/* Summary cards */
+.cashier-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.cashier-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--border);
+  color: var(--brown);
+}
+
+.cashier-summary-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cashier-summary-card strong {
+  font-size: 25px;
+}
+
+.cashier-summary-card span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Cashier orders table */
+.cashier-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.cashier-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.cashier-table th,
+.cashier-table td {
+  padding: 17px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.cashier-table th {
+  color: var(--brown);
+  background: #faf6ef;
+  font-weight: 600;
+}
+
+.cashier-table td {
+  color: var(--muted);
+}
+
+.cashier-table td strong {
+  color: var(--brown);
+}
+
+/* Payment and order status */
+.cashier-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f4ead8;
+  color: #805a24;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+
+.status-ready,
+.payment-paid {
+  background: #e8f5ec;
+  color: #398052;
+}
+
+.payment-pending {
+  background: #fff2d9;
+  color: #946319;
+}
+
+/* Payment action */
+.cashier-pay-button {
+  padding: 9px 12px;
+  border: none;
+  background: var(--brown);
+  color: white;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.cashier-pay-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cashier-paid-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #398052;
+  font-size: 11px;
+}
+
+.cashier-waiting-label {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.cashier-table-note {
+  padding: 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Empty and error messages */
+.cashier-empty {
+  padding: 65px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.cashier-empty h2 {
+  margin: 15px 0 8px;
+  color: var(--brown);
+}
+
+.cashier-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 14px;
+  background: #fff0ef;
+  color: #a33c35;
+  font-size: 13px;
+}
+
+/* Responsive layout */
+@media (max-width: 750px) {
+  .cashier-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .cashier-dashboard .dashboard-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

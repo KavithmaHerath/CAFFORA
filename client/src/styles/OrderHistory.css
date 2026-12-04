@@ -1,0 +1,102 @@
+
+/* ========================================
+   CAFFORA - CUSTOMER ORDER HISTORY
+======================================== */
+
+/* Order history list */
+.order-history-list {
+  display: grid;
+  gap: 22px;
+}
+
+.order-history-card {
+  background: #fffdf9;
+  border: 1px solid #eadfce;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+/* Order history layout */
+.order-history-header,
+.order-history-footer,
+.order-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.order-history-header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee5d9;
+}
+
+.order-history-header h3 {
+  margin: 6px 0;
+}
+
+.order-history-header p,
+.order-history-footer p {
+  margin: 0;
+  color: #806f60;
+}
+
+/* Items */
+.order-history-items {
+  padding: 18px 0;
+  display: grid;
+  gap: 12px;
+}
+
+.order-history-item {
+  font-size: 14px;
+}
+
+/* Order footer */
+.order-history-footer {
+  padding-top: 16px;
+  border-top: 1px solid #eee5d9;
+}
+
+.order-history-footer strong {
+  color: #70452b;
+  font-size: 18px;
+}
+
+/* Order status */
+.order-status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #f3eadc;
+  color: #70452b;
+  font-size: 12px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.status-completed,
+.status-ready {
+  background: #e5f2e5;
+  color: #356b3b;
+}
+
+.status-cancelled {
+  background: #fbe7e5;
+  color: #a33b32;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .order-history-card {
+    padding: 16px;
+  }
+
+  .order-history-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-history-item {
+    align-items: flex-start;
+  }
+}

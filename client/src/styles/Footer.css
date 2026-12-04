@@ -1,0 +1,160 @@
+
+/* ========================================
+   CAFFORA - FOOTER STYLES
+   Styles for the website footer
+======================================== */
+
+/* Main footer background and text */
+.site-footer {
+  background: #302119;
+  color: #f7f2ea;
+  margin-top: 0;
+}
+
+/* Main footer columns layout */
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 45px;
+  padding-top: 65px;
+  padding-bottom: 60px;
+}
+
+/* Footer brand logo and name */
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f7f2ea;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+}
+
+/* Footer logo and brand accent colour */
+.footer-brand svg,
+.footer-brand .brand-accent {
+  color: #d6a879;
+}
+
+/* Footer description text */
+.footer-description {
+  max-width: 330px;
+  color: #c8b7a9;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+
+/* Footer navigation columns */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+/* Footer column headings */
+.footer-column h3 {
+  color: #f1d4b5;
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+/* Footer navigation links */
+.footer-column > a {
+  color: #c8b7a9;
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color 0.2s ease;
+}
+
+/* Footer link hover effect */
+.footer-column > a:hover,
+.footer-contact a:hover {
+  color: #d6a879;
+}
+
+/* Footer contact information */
+.footer-contact p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #c8b7a9;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+/* Footer contact icons */
+.footer-contact svg {
+  flex-shrink: 0;
+  color: #d6a879;
+  margin-top: 2px;
+}
+
+/* Footer contact links */
+.footer-contact a {
+  color: #c8b7a9;
+  text-decoration: none;
+}
+
+/* Bottom footer divider */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+/* Copyright and bottom footer content */
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Copyright text */
+.footer-bottom-content p {
+  color: #bca99a;
+  font-size: 0.8rem;
+}
+
+/* Tablet responsive footer layout */
+@media (max-width: 850px) {
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 25px;
+  }
+}
+
+/* Mobile responsive footer layout */
+@media (max-width: 520px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    padding-top: 45px;
+    padding-bottom: 40px;
+    gap: 35px 18px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Small mobile screen layout */
+@media (max-width: 360px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-about {
+    grid-column: auto;
+  }
+}
