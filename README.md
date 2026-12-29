@@ -1,4 +1,4 @@
-# ☕ CAFFORA – Coffee Shop Management System
+# ☕ CAFFORA – Smart Coffee Shop Management Platform
 
 <p align="center">
   <img src="./Caffora_home.png" alt="CAFFORA" width="100%">
@@ -112,4 +112,4 @@ npm run dev
 
 **Kavithma Herath**
 
-CAFFORA – Coffee Shop Management System
+CAFFORA – Smart Coffee Shop Management Platform
